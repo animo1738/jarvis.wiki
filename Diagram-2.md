@@ -35,7 +35,6 @@ Parse JSON actions"]
         events[("events.json")]
         lists[("lists.json")]
         memory[("memory.json")]
-        cache[("cache.json")]
     end
 
     subgraph Speech["Speech Output"]
